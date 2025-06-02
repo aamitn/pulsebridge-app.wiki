@@ -1,0 +1,1 @@
+`Pulsebridge SMS Gateway` Android App | Maintained by [Bitmutex Technologies](https://bitmutex.com) © | 2023-2025 | MIT Licensed Open-Source Product
